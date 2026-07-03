@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Event Registration</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <h1>Event Registration Form</h1>
+        <p>Please fill out the form below to register for the event.</p>
+        <hr>
+        <h2>Participant Information</h2>
+        <ul>
+            <li>Full Name: </li>
+            <li>Email Address: </li>
+            <li>Phone Number: </li>
+        </ul>
+        <form>
+
+            <label>Full Name:</label>
+            <input type="text" placeholder="Full Name">
+            <label>Email Address:</label>
+            <input type="email" placeholder="Email Address">
+            <br>
+            <label>Phone Number:</label>
+            <input type="tel" placeholder="Phone Number">
+            <label>Date of Birth:</label>
+            <input type="date" id="dob" name="dob">
+            <label>Gender:</label>
+            <br>
+
+            <select>
+                <option value="">--Please choose an option--</option>
+                <option> Male</option>
+                <option> Female</option>
+                <option> Other</option>
+            </select>
+
+            <p>When you submit this form, your information will be saved. </p>
+              <label>Signature:</label>
+              <input type="text" placeholder="Signature">
+              <label>Date signed:</label>
+              <input type="date" id="date-signed" name="date-signed">
+              <br><br>
+              <button>submit</button>
+
+             </form>
+             <hr>
+             <p>Thank you for registering! We look forward to seeing you at the event.</p>
+      </body>
+</html>
